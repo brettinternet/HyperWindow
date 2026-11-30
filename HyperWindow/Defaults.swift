@@ -16,10 +16,10 @@ enum DefaultsKeys: String {
 let DefaultPreferences = [
     DefaultsKeys.moveModifiers.rawValue: Modifiers<Move>.defaultValue,
     DefaultsKeys.resizeModifiers.rawValue: Modifiers<Resize>.defaultValue,
-    DefaultsKeys.showMenuIcon.rawValue: NSNumber.init(booleanLiteral: true),
-    DefaultsKeys.launchAtLogin.rawValue: NSNumber.init(booleanLiteral: false),
-    DefaultsKeys.requireDragToActivate.rawValue: NSNumber.init(booleanLiteral: false),
-    DefaultsKeys.focusWindowOnManipulation.rawValue: NSNumber.init(booleanLiteral: false)
+    DefaultsKeys.showMenuIcon.rawValue: true,
+    DefaultsKeys.launchAtLogin.rawValue: false,
+    DefaultsKeys.requireDragToActivate.rawValue: false,
+    DefaultsKeys.focusWindowOnManipulation.rawValue: false
 ]
 
 
